@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Web Developer | Laravel | React | MERN</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Developer;Laravel+Expert;React+Lover;Building+SaaS+Apps" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=7F00FF&center=true&vCenter=true&lines=Full+Stack+Developer;Laravel+Expert;React+Lover;Building+SaaS+Apps" />
 </p>
 
 ---
@@ -41,8 +41,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=subhajitm6&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=subhajitm6&theme=tokyonight" />
 </p>
 
 ---
@@ -58,5 +58,5 @@
 ## 👀 Profile Views
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=subhajitm6&label=Profile%20views&color=00F7FF&style=flat" />
 </p>
